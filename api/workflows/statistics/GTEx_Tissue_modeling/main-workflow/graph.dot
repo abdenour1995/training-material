@@ -1,0 +1,15 @@
+digraph main {
+  node [fontname="Atkinson Hyperlegible", shape=box, color=white,style=filled,color=peachpuff,margin="0.2,0.2"];
+  edge [fontname="Atkinson Hyperlegible"];
+  0[color=lightblue,label="ℹ️ Input Dataset\nselected_gtex_v11_tpm_image_tissue_labels.csv"]
+  1[color=lightblue,label="ℹ️ Input Dataset\nselected_gtex_v11_tpm_image_tissue_dataset.zip"]
+  2[label="Image Learner"]
+  1 -> 2 [label="output"]
+  0 -> 2 [label="output"]
+  k49a40f52939945108b6c3be0649fad97[color=lightseagreen,label="Output\npredictions"]
+  2 -> k49a40f52939945108b6c3be0649fad97
+  k6ade99507c23488f90f36c5672d4cdc5[color=lightseagreen,label="Output\nmodel"]
+  2 -> k6ade99507c23488f90f36c5672d4cdc5
+  kac45720a19b4488798b7cbb59c2138bb[color=lightseagreen,label="Output\nreport"]
+  2 -> kac45720a19b4488798b7cbb59c2138bb
+}
